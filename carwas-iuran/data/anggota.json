@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nama": "Irfan",
+    "kelas": "Teknik Komputer"
+  },
+  {
+    "id": 2,
+    "nama": "Budi",
+    "kelas": "Teknik Elektro"
+  },
+  {
+    "id": 3,
+    "nama": "Rizki",
+    "kelas": "Informatika"
+  }
+]

@@ -1,0 +1,56 @@
+<div class="card">
+
+    <div class="form-group">
+
+        <input
+            type="text"
+            id="nama"
+            placeholder="Nama">
+
+        <select id="bulan">
+            <option>Januari</option>
+            <option>Februari</option>
+            <option>Maret</option>
+            <option>April</option>
+            <option>Mei</option>
+            <option>Juni</option>
+            <option>Juli</option>
+            <option>Agustus</option>
+            <option>September</option>
+            <option>Oktober</option>
+            <option>November</option>
+            <option>Desember</option>
+        </select>
+
+        <input
+            type="number"
+            id="jumlah"
+            placeholder="Jumlah">
+
+        <button onclick="tambahPembayaran()">
+            Tambah Pembayaran
+        </button>
+
+    </div>
+</div>
+
+<div class="card">
+    <h2 class="kas">
+        Total Kas:
+        <span id="totalKas">Rp 0</span>
+    </h2>
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>Nama</th>
+            <th>Bulan</th>
+            <th>Jumlah</th>
+            <th>Status</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+
+    <tbody id="tableData"></tbody>
+</table>
